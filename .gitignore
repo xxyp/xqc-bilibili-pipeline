@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+downloads/
+state/
+.pytest_cache/
+.workbuddy/
+xqc-bilibili-pipeline.zip

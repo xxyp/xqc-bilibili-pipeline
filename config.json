@@ -1,0 +1,11 @@
+{
+  "channel_url": "https://www.youtube.com/@xQcOW/videos",
+  "output_dir": "downloads",
+  "db_path": "state/jobs.sqlite",
+  "playlist_limit": 10,
+  "max_downloads_per_run": 2,
+  "max_attempts": 3,
+  "format_selector": "bv*[height<=1080]+ba/b[height<=1080]/b",
+  "authorization_confirmed": false,
+  "authorization_note": ""
+}
